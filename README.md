@@ -13,7 +13,7 @@ Mata kuliah Arsitektur Komputer dan Sistem Operasi, Prodi S1 Sains Data, Univers
 ## Isi folder
 | Berkas | Keterangan |
 | --- | --- |
-| `Proyek_AKSO_kelompok9_nau.ipynb` | Notebook eksperimen beserta output dan grafiknya |
+| `Proyek_AKSO_kelompok_9.ipynb` | Notebook eksperimen beserta output dan grafiknya |
 | `Dockerfile` | Lingkungan untuk menjalankan ulang notebook |
 | `requirements.txt` | Daftar library |
 | `README.md` | Panduan ini |
