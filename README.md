@@ -1,4 +1,4 @@
-# UAS AKSO — Kelompok 9, Studi Kasus C
+# UAS AKSO — Kelompok 9
 
 **Analisis Kinerja Thread, Process, dan Async: Lebih Banyak Worker, Lebih Cepat?**
 Mata kuliah Arsitektur Komputer dan Sistem Operasi, Prodi S1 Sains Data, Universitas Negeri Surabaya.
