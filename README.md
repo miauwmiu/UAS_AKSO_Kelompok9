@@ -14,9 +14,11 @@ Mata kuliah Arsitektur Komputer dan Sistem Operasi, Prodi S1 Sains Data, Univers
 | Berkas | Keterangan |
 | --- | --- |
 | `Proyek_AKSO_kelompok_9.ipynb` | Notebook eksperimen beserta output dan grafiknya |
+| `Laporan Akso Kelompok 9.pdf` | Laporan Hasil eksperimen |
 | `Dockerfile` | Lingkungan untuk menjalankan ulang notebook |
 | `requirements.txt` | Daftar library |
 | `README.md` | Panduan ini |
+
 
 Saat notebook dijalankan, berkas berikut dibuat otomatis di folder kerja: `konfig_kelompok.json`, `hipotesis.json`, `tugas.py`, `server_lokal.py`, `pemantau_lokal.py`, `hasil_mentah.csv`, `referensi_<id>.json`, dan grafik `grafik1_speedup.png`, `grafik2_cpu_per_core.png`, `grafik3_context_switch.png`.
 
