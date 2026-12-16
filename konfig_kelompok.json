@@ -1,0 +1,53 @@
+{
+  "kelompok": 9,
+  "anggota": [
+    [
+      "Satya Hanindito Tri Atmaja",
+      "26031554065"
+    ],
+    [
+      "Lintang Kirana",
+      "26031554099"
+    ],
+    [
+      "Naura Kamilatun Nisa'",
+      "26031554141"
+    ]
+  ],
+  "konfig": {
+    "seed": 9541,
+    "n_file": 541,
+    "delay_ms": [
+      64,
+      256
+    ],
+    "ukuran_kb": [
+      32,
+      128
+    ],
+    "n_gambar": 225,
+    "sisi_gambar": 96,
+    "ambang": 128,
+    "worker": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "ulangan": 10,
+    "metode_start": "spawn",
+    "mode_uji_cepat": false
+  },
+  "konfig_id": "14c35928",
+  "spek": {
+    "python": "3.14.4",
+    "os": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "cpu_logis": 8,
+    "cpu_fisik": 4,
+    "ram_gb": 8.3,
+    "gil_aktif": true
+  }
+}

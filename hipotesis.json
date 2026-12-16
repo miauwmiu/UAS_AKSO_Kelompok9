@@ -1,0 +1,41 @@
+{
+  "waktu": "2026-12-16T18:01:54",
+  "sidik": "5247cd9a6703",
+  "hipotesis": {
+    "W1-V2": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3.8,
+      "alasan": "W1 bersifat I/O-bound sehingga saat satu thread menunggu respons jaringan dari server (blocked), Python melepas GIL dan OS menjadwalkan thread lain agar 4 unduhan berjalan bersamaan dengan overhead thread yang rendah."
+    },
+    "W1-V3": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3.2,
+      "alasan": "Keempat process dapat menunggu operasi I/O jaringan secara paralel, namun speedup-nya sedikit lebih rendah dibanding threading karena adanya overhead pembuatan process, alokasi memori terpisah, dan komunikasi antar-process (IPC)."
+    },
+    "W1-V4": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3.9,
+      "alasan": "Event loop asyncio memanfaatkan I/O multiplexing non-blocking pada satu thread sehingga 4 permintaan dapat berjalan konkuren secara sangat efisien tanpa overhead pembuatan banyak thread/process maupun context switch kernel."
+    },
+    "W2-V2": {
+      "prediksi": "sama",
+      "speedup_4_worker": 0.95,
+      "alasan": "W2 bersifat CPU-bound dengan loop Python murni sehingga eksekusi terhalang oleh GIL yang membatasi hanya satu thread yang menjalankan bytecode pada satu waktu, ditambah sedikit overhead perebutan GIL dan context switch OS."
+    },
+    "W2-V3": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3.4,
+      "alasan": "Setiap process memiliki interpreter Python dan ruang memori sendiri sehingga terbebas dari batasan GIL dan mampu mengeksekusi pengolahan gambar secara paralel di beberapa core CPU, dengan sedikit pengurangan efisiensi akibat overhead pembuatan process dan IPC."
+    },
+    "W2-V4a": {
+      "prediksi": "sama",
+      "speedup_4_worker": 0.98,
+      "alasan": "Coroutine dijalankan secara kooperatif pada satu thread event loop; karena fungsi olah gambar bersifat CPU-bound sinkron tanpa titik await, setiap tugas memblokir event loop hingga selesai sehingga eksekusinya tetap sekuensial seperti V1."
+    },
+    "W2-V4b": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3.3,
+      "alasan": "Beban komputasi CPU-bound didelegasikan melalui run_in_executor ke ProcessPoolExecutor sehingga worker berjalan paralel di core berbeda tanpa terkendala GIL, dengan sedikit overhead tambahan dari koordinasi event loop dan IPC."
+    }
+  }
+}
